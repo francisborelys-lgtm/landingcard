@@ -1,0 +1,177 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.main {
+    position: relative;
+    min-height: 100vh;
+    background: radial-gradient(rgb(180, 89, 15), rgb(119, 29, 2));
+    display: flex;
+    background-color: black;
+
+header {
+    min-width: 100%;
+    padding: 20px 50px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between; /* logo a la izquierda, menú a la derecha */
+    align-items: center;
+    z-index: 1000;
+
+    .logo {
+        max-width: 120px;
+    }
+
+    .navigation {
+        display: flex;
+        gap: 40px; /* más separación entre links */
+
+        li {
+            list-style: none;
+
+            a {
+                position: relative;
+                color: #ff0000;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 1.5em; /* ✅ más grande */
+                transition: 0.3s;
+
+                &:hover {
+                    color: #ff7b00;
+                }
+            }
+        }
+    }
+}
+
+
+    .content {
+        position: relative;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 180px; /* ✅ baja el contenido para que no choque con el header */
+
+        .text {
+            width: 100%;
+            max-width: 600px;
+
+            h2 {
+                color: #000000;
+                font-size: 5em;
+                font-weight: 300;
+                line-height: 1.1em;
+                margin: 20px 30px;
+
+                span {
+                    font-weight: 700;
+                    color: #ff7b00;
+                }
+            }
+
+            p {
+                color: #ec8107;
+                font-weight: 400;
+                line-height: 1.5em;
+                margin: 20px 30px;
+            }
+
+            .boton {
+                position: relative;
+                display: inline-block;
+                padding: 20px 50px;
+                background: #dabb10;
+                color: #000000;
+                font-size: 1.1em;
+                font-weight: 500;
+                border-radius: 40px;
+                text-decoration: none;
+                transition: 0.25s;
+                margin: 20px 30px;
+
+                &:hover {
+                    letter-spacing: 20px;
+                }
+            }
+
+            /* Redes sociales debajo del botón */
+            .sci {
+                display: flex;
+                margin: 20px 30px;
+
+                li {
+                    list-style: none;
+
+                    a {
+                        color: #000000;
+                        font-size: 2em;
+                        margin-right: 15px;
+                        display: inline-block;
+                        transition: 0.25s;
+
+                        &:hover {
+                            transform: translateY(-5px);
+                        }
+                    }
+                }
+            }
+        }
+
+      .content-img {
+    position: absolute; /* para moverla libremente sobre la página */
+    top:250px;          /* ajusta la distancia desde arriba */
+    right: 300px;        /* ajusta la distancia desde la derecha */
+    max-width: 40%;     /* controla el tamaño relativo a la pantalla */
+
+    .subcontent-img {
+        display: block;
+
+        img {
+            width: 125%;
+            max-width: 150%;
+            transition: transform 0.4s ease;
+            cursor: pointer;
+
+            &:hover {
+                transform: scale(1.1); /* efecto al pasar el mouse */
+            }
+        }
+    }
+}
+
+    }
+}
+
+@media (max-width: 600px) {
+    .main {
+        padding: 120px 20px;
+
+        .content {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            .text {
+                h2 {
+                    margin-top: 20px;
+                    font-size: 2.5em;
+                }
+
+                .sci {
+                    justify-content: center;
+                }
+            }
+
+            .content-img {
+                margin-top: 30px;
+            }
+        }
+    }
+}
